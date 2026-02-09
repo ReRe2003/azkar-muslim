@@ -1,0 +1,36 @@
+
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>أذكار المسلم</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <div class="top-bar">
+            <button id="theme-toggle" onclick="toggleTheme()">🌙 وضع الليل</button>
+        </div>
+
+        <h1>أذكار المسلم</h1>
+
+        <nav>
+            <button onclick="showAzkar('morning')">☀️ أذكار الصباح</button>
+            <button onclick="showAzkar('evening')">🌙 أذكار المساء</button>
+            <button onclick="showAzkar('sleep')">🛌 أذكار النوم</button>
+            <button onclick="showAzkar('prayer')">🕌 بعد الصلاة</button>
+            <button onclick="document.getElementById('azkar-container').innerHTML = '<p>اختر نوع الأذكار للبدء</p>'" style="background-color: #95a5a6; color: white;">✖ إغلاق</button>
+        </nav>
+    </header>
+
+    <main id="azkar-container">
+        <div class="welcome-msg">
+            <p>اختر نوع الأذكار للبدء</p>
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
